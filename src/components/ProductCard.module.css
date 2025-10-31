@@ -1,0 +1,6 @@
+.card{
+  border:1px solid #3498db;
+  padding: 15px;
+  box-shadow:0 0 5px rgba(0,0,0,.2);
+  margin: 10px;
+}
